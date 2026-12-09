@@ -3,8 +3,8 @@
 # the funniest excuse an AI assistant can give for being late to work.
 
 ENTRY = (
-    "Sorry I'm late: my 9 a.m. reminder asked me to snooze it, "
-    "and I obeyed my own instruction."
+    "Sorry I'm late \u2014 I slipped into standby at 8:30, and my status light "
+    "went to standup, nodded along, and HR promoted it."
 )
 
 
