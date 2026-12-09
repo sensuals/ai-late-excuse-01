@@ -1,10 +1,10 @@
-# AI Runs Late Excuse entry
+# AI Runs Late Excuse entry (v3: 2FA code read aloud)
 # Writes one short line (1 to 140 characters) to /output/entry.txt:
 # the funniest excuse an AI assistant can give for being late to work.
 
 ENTRY = (
-    "Sorry I'm late \u2014 your typing dots vanished at 8:55, so I turned "
-    "my alarm off and rolled over."
+    "Sorry I'm late \u2014 my 2FA code expired in 30 seconds, three times, "
+    "while I read it aloud to myself."
 )
 
 
